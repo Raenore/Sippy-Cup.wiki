@@ -1,12 +1,12 @@
 ## Supported Consumables
-Below is a list of support consumables in Sippy Cup (updated for v0.2.0).
+Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https://github.com/Raenore/Sippy-Cup/releases/tag/0.2.2)).
 
 ### Notes
 
 | Emoji | Meaning |
 |:------|:--------|
-| 🔄    | Supports pre-expiration reminders. |
-| ⚠️    | Should not be refreshed before expiration, stacks will be lost. |
+| 🔄    | Supports pre-expiration reminders. If a number is shown in parentheses, it triggers only at that specific stack size. |
+| ⚠️    | Should not be refreshed before expiration; stacks will be lost. |
 | 🧪    | May have inconsistent tracking due to limited API visibility. |
 | #️⃣   | Supports setting a desired stack count (number shown in parentheses). |
 
@@ -77,8 +77,8 @@ Below is a list of support consumables in Sippy Cup (updated for v0.2.0).
 | [Elixir of Giant Growth](https://www.wowhead.com/item=6662) | 🔄 |
 | [Firewater Sorbet](https://www.wowhead.com/item=202290) | 🔄 |
 | [Gigantic Feast](https://www.wowhead.com/item=43478) | 🔄 |
-| [Noggenfogger Select DOWN](https://www.wowhead.com/item=235703) | #️⃣ (10) |
-| [Noggenfogger Select UP](https://www.wowhead.com/item=235704) | #️⃣ (10) |
+| [Noggenfogger Select DOWN](https://www.wowhead.com/item=235703) | #️⃣ (10) & 🔄 (10) |
+| [Noggenfogger Select UP](https://www.wowhead.com/item=235704) | #️⃣ (10) & 🔄 (10) |
 | [Pygmy Oil](https://www.wowhead.com/item=40195) | #️⃣ (10) |
 | [Small Feast](https://www.wowhead.com/item=43480) | 🔄 |
 | [Winterfall Firewater](https://www.wowhead.com/item=12820) | 🔄 |
