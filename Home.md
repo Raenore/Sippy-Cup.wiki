@@ -112,25 +112,25 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 
 | Item | Notes |
 |------|:---:|
-| Awakened Supply Crate | 🔄 |
-| Black Ice |  |
-| Blingtron's Circuit Design Tutorial |  |
-| Cave Spelunker's Torch |  |
-| Chowdar's Favorite Ribbon | 🔄 |
-| Coldflame Ring |  |
-| Cyrce's Circlet |  |
-| Delicate Crimson Parasol | 🔄 |
-| Delicate Ebony Parasol | 🔄 |
-| Delicate Jade Parasol | 🔄 |
-| Delicate Silk Parasol | 🔄 |
-| Eternal Black Diamond Ring |  |
-| Hallowfall Supply Cache | 🔄 |
-| JewelCraft |  |
-| Noble's Eternal Elementium Signet |  |
-| Stylish Black Parasol | 🔄 |
-| The Countess's Parasol | 🔄 |
-| Uncracked Cold Ones / Kaja'Cola Enthusiast | 🔄 |
-| Weathered Purple Parasol | 🔄 |
+| [Awakened Supply Crate](https://www.wowhead.com/item=235015) | 🔄 |
+| [Black Ice](https://www.wowhead.com/item=133997) |  |
+| [Blingtron's Circuit Design Tutorial](https://www.wowhead.com/item=132518) |  |
+| [Cave Spelunker's Torch](https://www.wowhead.com/item=224552) |  |
+| [Chowdar's Favorite Ribbon](https://www.wowhead.com/item=242323) | 🔄 |
+| [Coldflame Ring](https://www.wowhead.com/item=228789) |  |
+| [Cyrce's Circlet](https://www.wowhead.com/item=235041) |  |
+| [Delicate Crimson Parasol](https://www.wowhead.com/item=212524) | 🔄 |
+| [Delicate Ebony Parasol](https://www.wowhead.com/item=212525) | 🔄 |
+| [Delicate Jade Parasol](https://www.wowhead.com/item=212523) | 🔄 |
+| [Delicate Silk Parasol](https://www.wowhead.com/item=212500) | 🔄 |
+| [Eternal Black Diamond Ring](https://www.wowhead.com/item=134007) |  |
+| [Hallowfall Supply Cache](https://www.wowhead.com/item=233486) | 🔄 |
+| [JewelCraft](https://www.wowhead.com/item=130251) |  |
+| [Noble's Eternal Elementium Signet](https://www.wowhead.com/item=134004) |  |
+| [Stylish Black Parasol](https://www.wowhead.com/item=182694) | 🔄 |
+| [The Countess's Parasol](https://www.wowhead.com/item=182696) | 🔄 |
+| [Uncracked Cold Ones / Kaja'Cola Enthusiast](https://www.wowhead.com/item=234951) | 🔄 |
+| [Weathered Purple Parasol](https://www.wowhead.com/item=182695) | 🔄 |
 
 ---
 
@@ -148,24 +148,35 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 
 | Item | Notes |
 |------|:---:|
-| Akunda's Firesticks | ➖ |
-| Arathi Book Collection |  |
-| Brazier of Madness | ➖ |
-| Crystalline Campfire | ➖ |
-| Cozy Bonfire | ≠ |
-| Desk-in-a-Box |  |
-| Eternal Kiln | ≠ |
-| Ever-Abundant Hearth | ➖ |
-| Felflame Campfire | ➖ |
-| Grim Campfire | ➖ |
-| Leylight Brazier | ➖ |
-| Maruuk Cooking Pot | ➖ |
-| Muckpool Cookpot | ➖ |
-| Soweezi's Comfy Lawn Chair | 🔄 |
-| Steamworks Sausage Grill | ➖ |
-| Stonebound Lantern | ➖ |
-| Tuskarr Traveling Soup Pot | ➖ |
-| Wayfarer's Bonfire | ≠ |
+| [Akunda's Firesticks](https://www.wowhead.com/item=163211) | ➖ |
+| [Arathi Book Collection](https://www.wowhead.com/item=225659) |  |
+| [Brazier of Madness](https://www.wowhead.com/item=203757) | ➖ |
+| [Crystalline Campfire](https://www.wowhead.com/item=153039) | ➖ |
+| [Cozy Bonfire](https://www.wowhead.com/item=116435) | ≠ |
+| [Desk-in-a-Box](https://www.wowhead.com/item=235050) |  |
+| [Eternal Kiln](https://www.wowhead.com/item=104309) | ≠ |
+| [Ever-Abundant Hearth](https://www.wowhead.com/item=184404) | ➖ |
+| [Felflame Campfire](https://www.wowhead.com/item=127652) | ➖ |
+| [Grim Campfire](https://www.wowhead.com/item=67097) | ➖ |
+| [Leylight Brazier](https://www.wowhead.com/item=128536) | ➖ |
+| [Maruuk Cooking Pot](https://www.wowhead.com/item=198402) | ➖ |
+| [Muckpool Cookpot](https://www.wowhead.com/item=182780) | ➖ |
+| [Soweezi's Comfy Lawn Chair](https://www.wowhead.com/item=234473) | 🔄 |
+| [Steamworks Sausage Grill](https://www.wowhead.com/item=116757) | ➖ |
+| [Stonebound Lantern](https://www.wowhead.com/item=219403) | ➖ |
+| [Tuskarr Traveling Soup Pot](https://www.wowhead.com/item=199892) | ➖ |
+| [Wayfarer's Bonfire](https://www.wowhead.com/item=117573) | ≠ |
+
+---
+
+### Prism
+
+#### Consumables
+
+| Item | Notes |
+|------|:---:|
+| [Projected Prism](https://www.wowhead.com/item=193029) | 🔄 |
+| [Reflecting Prism](https://www.wowhead.com/item=112384) | 🔄 |
 
 ---
 
@@ -189,4 +200,5 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 
 | Item | Notes |
 |------|:---:|
-| Darkmoon Seesaw / Childlike Wonder | 🔄 |
+| [Darkmoon Seesaw / Childlike Wonder](https://www.wowhead.com/item=97994) | 🔄 |
+
