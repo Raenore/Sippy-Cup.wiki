@@ -3,12 +3,13 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 
 ### Notes
 
-| Emoji | Meaning |
-|:------|:--------|
-| 🔄    | Supports pre-expiration reminders. If a number is shown in parentheses, it triggers only at that specific stack size. |
-| ⚠️    | Should not be refreshed before expiration; stacks will be lost. |
-| 🧪    | May have inconsistent tracking due to limited API visibility. |
-| #️⃣   | Supports setting a desired stack count (number shown in parentheses). |
+| Emoji | Title | Meaning |
+|:-----:|:--------|:--------|
+| 🔄 | Pre-Expiration Support | This consumable/toy supports pre-expiration reminders and will notify you shortly before it expires when the pre-expiration reminder option is enabled. |
+| ❌ | Non-Refreshable | Refreshing this consumable/toy early will waste the stack without renewing its effect or timer. |
+| ➕ | Stack Count Support | This consumable/toy supports setting a desired stack count and will remind you when your current stacks are below that number. |
+| ➖ | Tracking Limitations | This consumable/toy is harder to track and may occasionally cause irregularities. |
+| ≠ | Cooldown Mismatch | This consumable/toy has a longer cooldown than its effect duration, which may cause the reminder popup to appear while the refresh button is still on cooldown. |
 
 ---
 
@@ -34,7 +35,7 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 | [Radiant Focus](https://www.wowhead.com/item=234287) | 🔄 |
 | [Scroll of Inner Truth](https://www.wowhead.com/item=163695) |  |
 | [Stinky Bright Potion](https://www.wowhead.com/item=204370) | 🔄 |
-| [Sunglow](https://www.wowhead.com/item=153192) | ⚠️ |
+| [Sunglow](https://www.wowhead.com/item=153192) | ❌ |
 | [Tattered Arathi Prayer Scroll](https://www.wowhead.com/item=234466) | 🔄 |
 | [Temporally-Locked Sands](https://www.wowhead.com/item=201436) | 🔄 |
 | [Weary Sands](https://www.wowhead.com/item=201438) | 🔄 |
@@ -73,7 +74,7 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 
 | Item | Notes |
 |------|:---:|
-| [Darkmoon Firewater](https://www.wowhead.com/item=124671) | ⚠️ |
+| [Darkmoon Firewater](https://www.wowhead.com/item=124671) | ❌ |
 | [Elixir of Giant Growth](https://www.wowhead.com/item=6662) | 🔄 |
 | [Firewater Sorbet](https://www.wowhead.com/item=202290) | 🔄 |
 | [Gigantic Feast](https://www.wowhead.com/item=43478) | 🔄 |
