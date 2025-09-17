@@ -64,9 +64,9 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 
 | Item | Notes |
 |------|:---:|
-| [Decorative Yard Flamingo](https://www.wowhead.com/item=234282) | 🧪 |
-| [Holy Candle](https://www.wowhead.com/item=216708) | 🧪 |
-| [Single-Use Grill](https://www.wowhead.com/item=237332) | 🧪 |
+| [Decorative Yard Flamingo](https://www.wowhead.com/item=234282) | ➖ |
+| [Holy Candle](https://www.wowhead.com/item=216708) | ➖ |
+| [Single-Use Grill](https://www.wowhead.com/item=237332) | ➖ |
 
 ---
 
@@ -78,8 +78,8 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 | [Elixir of Giant Growth](https://www.wowhead.com/item=6662) | 🔄 |
 | [Firewater Sorbet](https://www.wowhead.com/item=202290) | 🔄 |
 | [Gigantic Feast](https://www.wowhead.com/item=43478) | 🔄 |
-| [Noggenfogger Select DOWN](https://www.wowhead.com/item=235703) | #️⃣ (10) & 🔄 (10) |
-| [Noggenfogger Select UP](https://www.wowhead.com/item=235704) | #️⃣ (10) & 🔄 (10) |
-| [Pygmy Oil](https://www.wowhead.com/item=40195) | #️⃣ (10) |
+| [Noggenfogger Select DOWN](https://www.wowhead.com/item=235703) | ➕ (10) & 🔄 (10) |
+| [Noggenfogger Select UP](https://www.wowhead.com/item=235704) | ➕ (10) & 🔄 (10) |
+| [Pygmy Oil](https://www.wowhead.com/item=40195) | ➕ (10) |
 | [Small Feast](https://www.wowhead.com/item=43480) | 🔄 |
 | [Winterfall Firewater](https://www.wowhead.com/item=12820) | 🔄 |
