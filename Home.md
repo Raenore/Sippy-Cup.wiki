@@ -15,13 +15,30 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 
 ### Appearance
 
+#### Consumables
+
 | Item | Notes |
 |------|:---:|
 | [Blubbery Muffin](https://www.wowhead.com/item=197767) | 🔄 |
 
+#### Toys
+
+| Item | Notes |
+|------|:---:|
+| [Arachnoserum](https://www.wowhead.com/item=228705) | ≠ |
+| [Candleflexer's Dumbbell](https://www.wowhead.com/item=228698) | ➖ |
+| [Highborne Memento](https://www.wowhead.com/item=166790) | ≠ |
+| [Illusive Kobyss Lure](https://www.wowhead.com/item=225641) | ≠ |
+| [Magic Pet Mirror](https://www.wowhead.com/item=127696) | ≠ |
+| [Narcissa's Mirror](https://www.wowhead.com/item=140231) | ➖ |
+| [Professor Chirpsnide's Im-PECK-able Harpy Disguise](https://www.wowhead.com/item=191891) | ≠ |
+| [Seed of Renewed Souls](https://www.wowhead.com/item=200960) | 🔄 |
+
 ---
 
 ### Effect
+
+#### Consumables
 
 | Item | Notes |
 |------|:---:|
@@ -40,9 +57,42 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 | [Temporally-Locked Sands](https://www.wowhead.com/item=201436) | 🔄 |
 | [Weary Sands](https://www.wowhead.com/item=201438) | 🔄 |
 
+#### Toys
+
+| Item | Notes |
+|------|:---:|
+| [Anglers Fishing Raft](https://www.wowhead.com/item=85500) | 🔄 |
+| [Arathi Entertainer's Flame](https://www.wowhead.com/item=108739) | ≠ |
+| [Blazing Shadowflame Cinder](https://www.wowhead.com/item=205418) | ≠ |
+| [Blazing Wings](https://www.wowhead.com/item=116115) | ≠ |
+| [Date Simulation Modulator](https://www.wowhead.com/item=210975) |  |
+| [Decahedral Dwarven Dice](https://www.wowhead.com/item=36863) | ➖ |
+| [Deceptia's Smoldering Boots](https://www.wowhead.com/item=108743) | ≠ |
+| [Dredger Barrow Racer](https://www.wowhead.com/item=183989) | ➖ |
+| [Environmental Emulator](https://www.wowhead.com/item=198206) |  |
+| [Etheric Victory](https://www.wowhead.com/item=244470) | ≠ |
+| [Fire Festival Batons](https://www.wowhead.com/item=188701) | ➖ |
+| [Guise of the Phase Diver](https://www.wowhead.com/item=246903) | 🔄 |
+| [Heartsbane Grimoire](https://www.wowhead.com/item=163742) | 🔄 |
+| [Inky Black Potion](https://www.wowhead.com/item=124640) | 🔄 |
+| [Investi-gator's Pocketwatch](https://www.wowhead.com/item=206993) | 🔄 |
+| [Lampyridae Lure](https://www.wowhead.com/item=228413) | ≠ |
+| [Malfunctioning Stealthman 54](https://www.wowhead.com/item=192495) | 🔄 |
+| [Practice Ravager](https://www.wowhead.com/item=224192) | ≠ |
+| [Pretty Draenor Pearl](https://www.wowhead.com/item=108739) | ≠ |
+| [Scroll of Aeons](https://www.wowhead.com/item=173984) | ≠ |
+| [Set of Matches](https://www.wowhead.com/item=141649) | ≠ |
+| [Shuffling Sands](https://www.wowhead.com/item=201435) | ≠ |
+| [Shoe Shine Kit](https://www.wowhead.com/item=129055) |  |
+| [Tuskarr Dinghy](https://www.wowhead.com/item=198428) | 🔄 |
+| [Vindicator's Armor Polish Kit](https://www.wowhead.com/item=113375) | ≠ |
+| [Wayfarer's Bonfire](https://www.wowhead.com/item=117573) | ≠ |
+
 ---
 
 ### Handheld
+
+#### Consumables
 
 | Item | Notes |
 |------|:---:|
@@ -58,9 +108,35 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 | [Snow in a Cone](https://www.wowhead.com/item=197766) | 🔄 |
 | [Sparkbug Jar](https://www.wowhead.com/item=218107) | 🔄 |
 
+#### Toys
+
+| Item | Notes |
+|------|:---:|
+| Awakened Supply Crate | 🔄 |
+| Black Ice |  |
+| Blingtron's Circuit Design Tutorial |  |
+| Cave Spelunker's Torch |  |
+| Chowdar's Favorite Ribbon | 🔄 |
+| Coldflame Ring |  |
+| Cyrce's Circlet |  |
+| Delicate Crimson Parasol | 🔄 |
+| Delicate Ebony Parasol | 🔄 |
+| Delicate Jade Parasol | 🔄 |
+| Delicate Silk Parasol | 🔄 |
+| Eternal Black Diamond Ring |  |
+| Hallowfall Supply Cache | 🔄 |
+| JewelCraft |  |
+| Noble's Eternal Elementium Signet |  |
+| Stylish Black Parasol | 🔄 |
+| The Countess's Parasol | 🔄 |
+| Uncracked Cold Ones / Kaja'Cola Enthusiast | 🔄 |
+| Weathered Purple Parasol | 🔄 |
+
 ---
 
 ### Placement
+
+#### Consumables
 
 | Item | Notes |
 |------|:---:|
@@ -68,9 +144,34 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 | [Holy Candle](https://www.wowhead.com/item=216708) | ➖ |
 | [Single-Use Grill](https://www.wowhead.com/item=237332) | ➖ |
 
+#### Toys
+
+| Item | Notes |
+|------|:---:|
+| Akunda's Firesticks | ➖ |
+| Arathi Book Collection |  |
+| Brazier of Madness | ➖ |
+| Crystalline Campfire | ➖ |
+| Cozy Bonfire | ≠ |
+| Desk-in-a-Box |  |
+| Eternal Kiln | ≠ |
+| Ever-Abundant Hearth | ➖ |
+| Felflame Campfire | ➖ |
+| Grim Campfire | ➖ |
+| Leylight Brazier | ➖ |
+| Maruuk Cooking Pot | ➖ |
+| Muckpool Cookpot | ➖ |
+| Soweezi's Comfy Lawn Chair | 🔄 |
+| Steamworks Sausage Grill | ➖ |
+| Stonebound Lantern | ➖ |
+| Tuskarr Traveling Soup Pot | ➖ |
+| Wayfarer's Bonfire | ≠ |
+
 ---
 
 ### Size
+
+#### Consumables
 
 | Item | Notes |
 |------|:---:|
@@ -83,3 +184,9 @@ Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https:
 | [Pygmy Oil](https://www.wowhead.com/item=40195) | ➕ (10) |
 | [Small Feast](https://www.wowhead.com/item=43480) | 🔄 |
 | [Winterfall Firewater](https://www.wowhead.com/item=12820) | 🔄 |
+
+#### Toys
+
+| Item | Notes |
+|------|:---:|
+| Darkmoon Seesaw / Childlike Wonder | 🔄 |
