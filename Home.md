@@ -1,4 +1,4 @@
-## Supported Consumables
+## Supported Options
 Below is a list of support consumables in Sippy Cup (updated for [v0.2.2](https://github.com/Raenore/Sippy-Cup/releases/tag/0.2.2)).
 
 ### Notes
