@@ -2,7 +2,36 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.8.0] - 2026-08-03 
+## [0.8.3] - 2026-09-12
+Minor patch adding a Shadowlands toy and fixing several issues related to secrets in combat and other hidden-aura moments.
+
+### Added
+- Added 1 new toy ([#123](https://github.com/Raenore/Sippy-Cup/pull/123)):  
+  - [Guise of the Changeling](https://www.wowhead.com/item=187155)
+
+### Fixed  
+- Fixed additional situations involving secrets in combat (and other moments where aura data is hidden, like Challenge Mode) that could cause incorrect tracking or refresh popups, thanks to [TenaarFeiri](https://github.com/TenaarFeiri) for reporting the original issue ([#125](https://github.com/Raenore/Sippy-Cup/pull/125), [#127](https://github.com/Raenore/Sippy-Cup/pull/127), [#128](https://github.com/Raenore/Sippy-Cup/pull/128), [#129](https://github.com/Raenore/Sippy-Cup/pull/129)).  
+
+## [0.8.2] - 2026-08-12  
+Minor patch adding a new toy, updating support for Patch 12.1.0, and resolving ElvUI integration issues.  
+
+### Added
+- Added 1 new toy ([#120](https://github.com/Raenore/Sippy-Cup/pull/120)):  
+  - [Cursed Badge of the Soulcoilers](https://www.wowhead.com/item=280419)
+
+### Changed  
+- Updated the TOC to support WoW 12.1.0 ([#121](https://github.com/Raenore/Sippy-Cup/pull/121)).  
+
+### Fixed  
+- Fixed ElvUI styling for the popup's new Aura Icon ([#118](https://github.com/Raenore/Sippy-Cup/pull/118)).  
+
+## [0.8.1] - 2026-08-03  
+Small hotfix fixing the new feature indicators for the changed options.
+
+### Fixed  
+- Resolved a small issue where new feature indicators would not show up for the 0.8.x changes ([#103](https://github.com/Raenore/Sippy-Cup/pull/103)).  
+
+## [0.8.0] - 2026-08-03  
 Major architectural overhaul focused on codebase modernization, improved stability, and more reliable addon initialization.  
 
 ### Added
